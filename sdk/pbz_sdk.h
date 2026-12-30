@@ -2,9 +2,9 @@
  * PBZ Hook plugin SDK.
  *
  * PBZ Hook (version.dll in the game folder) is the engine: it loads with the game, draws the
- * overlay, reads Unreal Engine reflection data and installs code hooks. Plugins are ordinary
- * DLLs in PBZHook\plugins\ that use those services through the function table below, the
- * same split as Script Hook V (engine) and its .asi scripts (trainers, mods).
+ * overlay, reads Unreal Engine reflection data and installs code hooks. Plugins (trainers,
+ * mods) are ordinary DLLs in PBZHook\plugins\ that use those services through the function
+ * table below.
  *
  * A plugin exports two C functions:
  *

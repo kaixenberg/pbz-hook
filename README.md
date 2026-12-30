@@ -1,13 +1,13 @@
 # PBZ Hook + PBZ Trainer
 
-An unofficial in-game overlay and trainer for **Phantom Blade Zero** on PC (DirectX 12), split the
-way Script Hook V is for GTA V:
+An unofficial in-game overlay and trainer for **Phantom Blade Zero** on PC (DirectX 12), in two
+parts: an engine that loads with the game, and plugins that use it.
 
-| | Script Hook V | Here |
-|---|---|---|
-| Engine, loaded with the game | `ScriptHookV.dll` | `version.dll` (**PBZ Hook**) next to `PBZ.exe` |
-| Scripts / trainers | `*.asi` | `PBZHook\plugins\*.dll` (e.g. **PBZ Trainer**) |
-| SDK | `main.h`, `natives.h` | `sdk\pbz_sdk.h` |
+| Part | File |
+|---|---|
+| Engine, loaded with the game | `version.dll` (**PBZ Hook**) next to `PBZ.exe` |
+| Plugins (trainers, mods) | `PBZHook\plugins\*.dll` (e.g. **PBZ Trainer**) |
+| SDK for plugins | `sdk\pbz_sdk.h` |
 
 The engine owns everything game-wide: the DirectX 12 overlay and menu, Unreal Engine reflection
 (objects, properties, functions), calling game functions on the game thread, byte-pattern search,
