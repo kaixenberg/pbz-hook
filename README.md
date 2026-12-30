@@ -27,11 +27,12 @@ the game's data can't be read for a minute, the menu is allowed so its PBZ Hook 
 
 ## Install
 
-1. Get `version.dll` and `PBZTrainer.dll`, from a release or by building them (see Building).
-2. Copy `version.dll` into the game folder, next to `PBZ.exe`.
-3. Copy `PBZTrainer.dll` into `<game>\PBZHook\plugins\` (create both folders).
-4. Start the game and load a save, then press Insert for the menu.
+1. Download `pbz-hook-v<version>.zip` from [Releases](https://github.com/kaixenberg/pbz-hook/releases).
+2. Extract it into the game folder, the one that holds `PBZ.exe`: `version.dll` lands next to
+   `PBZ.exe` and `PBZTrainer.dll` in `PBZHook\plugins\`.
+3. Start the game and load a save, then press Insert for the menu.
 
+Building from source instead? `.\build.ps1 -Install` puts both DLLs in place (see Building).
 Don't run another trainer that patches the same game code at the same time.
 
 ## Files and settings
@@ -96,6 +97,10 @@ cross-compiles with MinGW-w64. Builds are reproducible.
 `PBZ_GAME_DIR` environment variable, or a `gamedir.txt` next to `build.ps1` (ignored by git).
 Unchanged files are skipped. While the game runs, the trainer is reloaded at once and the engine
 takes effect the next time the game starts.
+
+`.\release.ps1 -Version 1.2.3` packages the built DLLs as `dist\release\pbz-hook-v1.2.3.zip`,
+laid out like the game folder, with the license, a short readme and the third-party notices
+(`docker\notices.sh` assembles them from the license files in the build image).
 
 ## Writing a plugin
 
