@@ -1,0 +1,15 @@
+# Build output: attach the DLLs to a release instead
+/dist/
+
+# Notes holding copies of the game's own code (raw bytes, disassembly): never published
+/research/
+
+# Local settings: the game folder used by build.ps1 -Install
+/gamedir.txt
+
+# Frame captures (PBZHook\captures, tests)
+*.raw
+
+# Python
+__pycache__/
+*.pyc
